@@ -1,0 +1,3 @@
+/Applications/Coding/Packet Analyzer/build/CMakeFiles/packet_analyzer.dir
+/Applications/Coding/Packet Analyzer/build/CMakeFiles/edit_cache.dir
+/Applications/Coding/Packet Analyzer/build/CMakeFiles/rebuild_cache.dir

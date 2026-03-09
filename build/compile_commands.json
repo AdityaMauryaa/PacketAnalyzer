@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Applications/Coding/Packet Analyzer/build",
+  "command": "/usr/bin/c++  -I\"/Applications/Coding/Packet Analyzer/include\" -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o CMakeFiles/packet_analyzer.dir/src/main.cpp.o -c \"/Applications/Coding/Packet Analyzer/src/main.cpp\"",
+  "file": "/Applications/Coding/Packet Analyzer/src/main.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Applications/Coding/Packet Analyzer/build",
+  "command": "/usr/bin/c++  -I\"/Applications/Coding/Packet Analyzer/include\" -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o CMakeFiles/packet_analyzer.dir/src/pcap_reader.cpp.o -c \"/Applications/Coding/Packet Analyzer/src/pcap_reader.cpp\"",
+  "file": "/Applications/Coding/Packet Analyzer/src/pcap_reader.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/pcap_reader.cpp.o"
+},
+{
+  "directory": "/Applications/Coding/Packet Analyzer/build",
+  "command": "/usr/bin/c++  -I\"/Applications/Coding/Packet Analyzer/include\" -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -o CMakeFiles/packet_analyzer.dir/src/packet_parser.cpp.o -c \"/Applications/Coding/Packet Analyzer/src/packet_parser.cpp\"",
+  "file": "/Applications/Coding/Packet Analyzer/src/packet_parser.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/packet_parser.cpp.o"
+}
+]

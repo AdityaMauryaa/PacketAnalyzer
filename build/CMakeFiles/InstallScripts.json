@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Applications/Coding/Packet Analyzer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
